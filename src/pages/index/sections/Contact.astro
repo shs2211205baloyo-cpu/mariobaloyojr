@@ -9,7 +9,8 @@
         </p>
     </div>
 
-    <form id="contactForm" class="mx-auto max-w-2xl space-y-5">
+    <form action ="/api/contact" method="POST"
+    id="contactForm" class="mx-auto max-w-2xl space-y-5">
         <div>
             <label for="name" class="mb-2 block font-bold">Your Name</label>
             <input
@@ -46,8 +47,29 @@
                 required></textarea>
         </div>
 
-        <button type="submit" class="btn-accent w-full">Send Message</button>
+        <div class="honeypot" aria-hidden="true">
+        <label for="website">Leave this field empty</label>
+        <input
+            id="website"
+            name="website"
+            type="text"
+            tabindex="-1"
+            autocomplete="off"
+        />
+    </div>
+    <button type="submit" class="btn-accent w-full">Send Message</button>
         <p id="formNotice" class="text-center font-semibold" aria-live="polite">
         </p>
     </form>
 </section>
+
+<style>
+    .honeypot {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+</style>

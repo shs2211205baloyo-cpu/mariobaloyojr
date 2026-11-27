@@ -71,15 +71,3 @@ if (year) {
     year.textContent = new Date().getFullYear().toString();
 }
 
-const contactForm = document.getElementById("contactForm");
-const formNotice = document.getElementById("formNotice");
-contactForm?.addEventListener("submit", (event) => {
-    event.preventDefault();
-
-    if (formNotice) {
-        formNotice.textContent =
-            "Thank you! Your form is ready, but sending messages requires a backend or email service.";
-    }
-
-    contactForm.reset();
-});
