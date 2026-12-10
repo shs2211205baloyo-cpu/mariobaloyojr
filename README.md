@@ -1,10 +1,21 @@
-# Astro Starter Kit: Minimal
+# KULOTWORKZZ Website
 
-```sh
-npm create astro@latest -- --template minimal
-```
+## Contact form setup
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+The contact form sends messages through Resend. Configure these server-side
+environment variables before submitting the form:
+
+- `RESEND_API_KEY`: an API key from your Resend account.
+- `CONTACT_TO_EMAIL`: the inbox that should receive contact messages.
+
+For local development, copy `.env.example` to `.env` and fill in both values.
+Restart the dev server after changing `.env`. The `.env` file is ignored by Git;
+do not commit your API key.
+
+For deployment, add both variables to your hosting provider's environment
+settings and redeploy. The API currently sends from Resend's
+`onboarding@resend.dev` test address, which is intended for testing. For
+production, use a sender address on a domain verified with Resend.
 
 ## 🚀 Project Structure
 
